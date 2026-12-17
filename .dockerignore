@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/assessments.json
+data/assessments.backup.json
+data/assessments.corrupt.bak
+data/assessments_history.xlsx
+data/*.tmp
+data/*.tmp.xlsx
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtime assessments & temporary backups
+data/assessments.json
+data/assessments.backup.json
+data/assessments.corrupt.bak
+data/assessments_history.xlsx
+data/*.tmp
+data/*.tmp.xlsx
+
+# Generated PDF and Excel report exports
+reports/*.pdf
+reports/*.xlsx
+reports/*.tmp
+
+# Sensitive credentials & local secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

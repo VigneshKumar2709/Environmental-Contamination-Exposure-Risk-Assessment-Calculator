@@ -1,0 +1,441 @@
+{
+  "lead": {
+    "display_name": "Lead",
+    "aliases": [
+      "pb",
+      "lead (pb)",
+      "plumbum"
+    ],
+    "chemical_class": "Heavy Metal",
+    "notes": "US EPA IRIS does not establish a threshold Reference Dose (RfD) or Cancer Slope Factor for Lead because adverse neurodevelopmental effects occur without an identified safe threshold (MCLG = 0). Quantitative risk evaluation requires blood-lead biokinetic modeling (e.g., IEUBK / Adult Lead Methodology).",
+    "media_guidelines": {
+      "water": {
+        "value": 0.01,
+        "unit": "mg/L",
+        "source": "WHO Guidelines for Drinking-water Quality, 4th ed. (2022); US EPA Action Level = 0.015 mg/L",
+        "organization": "WHO / US EPA",
+        "source_document": "WHO Guidelines for Drinking-water Quality (4th ed.); US EPA Lead & Copper Rule",
+        "publication_year": "2022"
+      },
+      "soil": {
+        "value": 200.0,
+        "unit": "mg/kg",
+        "source": "US EPA Updated Residential Soil Lead Guidance (2024)",
+        "organization": "US EPA",
+        "source_document": "Updated Residential Soil Lead Guidance for CERCLA Sites and RCRA Corrective Action Facilities",
+        "publication_year": "2024"
+      },
+      "air": {
+        "value": 0.0005,
+        "unit": "mg/m³",
+        "source": "WHO Air Quality Guidelines for Europe, 2nd ed. (2000)",
+        "organization": "WHO",
+        "source_document": "Air Quality Guidelines for Europe (2nd ed.)",
+        "publication_year": "2000"
+      }
+    },
+    "toxicity": {
+      "oral_rfd": null,
+      "oral_rfd_food": null,
+      "inhalation_rfc": null,
+      "oral_csf": null,
+      "inhalation_iur": null,
+      "dermal_abs_soil": null,
+      "dermal_kp_water_cm_hr": null,
+      "giabs": null,
+      "toxicity_note": "No RfD or CSF is established for Lead; conventional HQ/Cancer Risk calculations are not scientifically appropriate."
+    }
+  },
+  "arsenic": {
+    "display_name": "Arsenic",
+    "aliases": [
+      "as",
+      "inorganic arsenic",
+      "arsenic (as)"
+    ],
+    "chemical_class": "Metalloid",
+    "notes": "Inorganic arsenic reference parameters from US EPA IRIS and WHO.",
+    "media_guidelines": {
+      "water": {
+        "value": 0.01,
+        "unit": "mg/L",
+        "source": "WHO Drinking-water Quality Guideline (2022) & US EPA Arsenic Rule MCL (2001)",
+        "organization": "WHO / US EPA",
+        "source_document": "WHO Guidelines for Drinking-water Quality; US EPA 40 CFR 141.62",
+        "publication_year": "2022"
+      },
+      "soil": {
+        "value": 22.0,
+        "unit": "mg/kg",
+        "source": "US EPA Regional Screening Level (non-cancer residential soil, 2024)",
+        "organization": "US EPA",
+        "source_document": "Regional Screening Levels (RSLs) Generic Tables",
+        "publication_year": "2024"
+      },
+      "food": {
+        "value": 0.2,
+        "unit": "mg/kg",
+        "source": "Codex Alimentarius CXS 193-1995 (polished rice inorganic arsenic ML, 2019)",
+        "organization": "FAO/WHO Codex",
+        "source_document": "General Standard for Contaminants and Toxins in Food and Feed (CXS 193-1995)",
+        "publication_year": "2019"
+      }
+    },
+    "toxicity": {
+      "oral_rfd": {
+        "value": 0.0003,
+        "unit": "mg/kg-day",
+        "source": "US EPA IRIS Summary for Arsenic, inorganic (1991/1993)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Arsenic, inorganic (CASRN 7440-38-2)",
+        "publication_year": "1993",
+        "target_endpoint": "Dermal (hyperpigmentation, keratosis) & vascular"
+      },
+      "inhalation_rfc": null,
+      "oral_csf": {
+        "value": 1.5,
+        "unit": "(mg/kg-day)^-1",
+        "source": "US EPA IRIS Oral Slope Factor for Arsenic, inorganic (1995)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Arsenic, inorganic",
+        "publication_year": "1995",
+        "target_endpoint": "Skin cancer"
+      },
+      "inhalation_iur": {
+        "value": 0.0043,
+        "unit": "(µg/m³)^-1",
+        "source": "US EPA IRIS Inhalation Unit Risk (1995)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Arsenic, inorganic",
+        "publication_year": "1995",
+        "target_endpoint": "Lung cancer"
+      },
+      "dermal_abs_soil": 0.03,
+      "dermal_abs_source": "US EPA RAGS Part E, Exhibit 3-4 (2004)",
+      "dermal_kp_water_cm_hr": 0.001,
+      "dermal_kp_source": "US EPA RAGS Part E, Exhibit B-4 (2004)",
+      "giabs": 1.0,
+      "giabs_source": "US EPA RAGS Part E, Exhibit 4-1 (2004)",
+      "toxicity_note": "Both non-cancer RfD and oral/inhalation carcinogenic slope values are documented."
+    }
+  },
+  "mercury": {
+    "display_name": "Mercury",
+    "aliases": [
+      "hg",
+      "inorganic mercury",
+      "mercury (hg)"
+    ],
+    "chemical_class": "Heavy Metal",
+    "notes": "Speciation governs toxicity: water/soil use inorganic mercuric chloride RfD; food (fish/seafood) uses methylmercury RfD; air uses elemental mercury vapor RfC.",
+    "media_guidelines": {
+      "water": {
+        "value": 0.006,
+        "unit": "mg/L",
+        "source": "WHO Drinking-water Quality Guideline (inorganic Hg, 2022; US EPA MCL = 0.002 mg/L)",
+        "organization": "WHO",
+        "source_document": "WHO Guidelines for Drinking-water Quality (4th ed.)",
+        "publication_year": "2022"
+      },
+      "soil": {
+        "value": 23.0,
+        "unit": "mg/kg",
+        "source": "US EPA Regional Screening Level (residential soil, mercuric chloride)",
+        "organization": "US EPA",
+        "source_document": "Regional Screening Levels (RSLs) Generic Tables",
+        "publication_year": "2024"
+      },
+      "air": {
+        "value": 0.0003,
+        "unit": "mg/m³",
+        "source": "US EPA IRIS RfC for Elemental Mercury (1995)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Mercury, elemental (CASRN 7439-97-6)",
+        "publication_year": "1995"
+      },
+      "food": {
+        "value": 0.5,
+        "unit": "mg/kg",
+        "source": "Codex Alimentarius CXS 193-1995 (methylmercury in fish)",
+        "organization": "FAO/WHO Codex",
+        "source_document": "General Standard for Contaminants and Toxins in Food and Feed (CXS 193-1995)",
+        "publication_year": "2019"
+      }
+    },
+    "toxicity": {
+      "oral_rfd": {
+        "value": 0.0003,
+        "unit": "mg/kg-day",
+        "source": "US EPA IRIS Oral RfD for Mercuric Chloride (1995)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Mercuric chloride (CASRN 7487-94-7)",
+        "publication_year": "1995",
+        "target_endpoint": "Renal / Autoimmune glomerulonephritis"
+      },
+      "oral_rfd_food": {
+        "value": 0.0001,
+        "unit": "mg/kg-day",
+        "source": "US EPA IRIS Oral RfD for Methylmercury (2001)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Methylmercury (CASRN 22967-92-6)",
+        "publication_year": "2001",
+        "target_endpoint": "Developmental neurotoxicity"
+      },
+      "inhalation_rfc": {
+        "value": 0.0003,
+        "unit": "mg/m³",
+        "source": "US EPA IRIS Inhalation RfC for Elemental Mercury (1995)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Mercury, elemental",
+        "publication_year": "1995",
+        "target_endpoint": "Central nervous system (tremor / neurobehavioral)"
+      },
+      "oral_csf": null,
+      "inhalation_iur": null,
+      "dermal_abs_soil": null,
+      "dermal_kp_water_cm_hr": null,
+      "giabs": null,
+      "toxicity_note": "Dermal absorption parameters are omitted for inorganic/elemental mercury screening."
+    }
+  },
+  "benzene": {
+    "display_name": "Benzene",
+    "aliases": [
+      "c6h6"
+    ],
+    "chemical_class": "Volatile Organic Compound (VOC)",
+    "notes": "Known human carcinogen (US EPA Group A) with both non-cancer and cancer benchmarks.",
+    "media_guidelines": {
+      "water": {
+        "value": 0.005,
+        "unit": "mg/L",
+        "source": "US EPA National Primary Drinking Water Regulation MCL (40 CFR 141.61)",
+        "organization": "US EPA",
+        "source_document": "National Primary Drinking Water Regulations",
+        "publication_year": "2009"
+      },
+      "soil": {
+        "value": 1.2,
+        "unit": "mg/kg",
+        "source": "US EPA Regional Screening Level (residential soil, 2024)",
+        "organization": "US EPA",
+        "source_document": "Regional Screening Levels (RSLs) Generic Tables",
+        "publication_year": "2024"
+      },
+      "air": {
+        "value": 0.03,
+        "unit": "mg/m³",
+        "source": "US EPA IRIS Inhalation RfC (2003)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Benzene (CASRN 71-43-2)",
+        "publication_year": "2003"
+      }
+    },
+    "toxicity": {
+      "oral_rfd": {
+        "value": 0.004,
+        "unit": "mg/kg-day",
+        "source": "US EPA IRIS Oral RfD (2003)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Benzene",
+        "publication_year": "2003",
+        "target_endpoint": "Hematological (decreased lymphocyte count)"
+      },
+      "inhalation_rfc": {
+        "value": 0.03,
+        "unit": "mg/m³",
+        "source": "US EPA IRIS Inhalation RfC (2003)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Benzene",
+        "publication_year": "2003",
+        "target_endpoint": "Hematological (decreased lymphocyte count)"
+      },
+      "oral_csf": {
+        "value": 0.055,
+        "unit": "(mg/kg-day)^-1",
+        "source": "US EPA IRIS Oral Slope Factor (upper-bound, 2000)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Benzene",
+        "publication_year": "2000",
+        "target_endpoint": "Leukemia"
+      },
+      "inhalation_iur": {
+        "value": 7.8e-06,
+        "unit": "(µg/m³)^-1",
+        "source": "US EPA IRIS Inhalation Unit Risk (upper-bound 7.8E-6, 2000)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Benzene",
+        "publication_year": "2000",
+        "target_endpoint": "Leukemia"
+      },
+      "dermal_abs_soil": null,
+      "dermal_kp_water_cm_hr": 0.015,
+      "dermal_kp_source": "US EPA RAGS Part E, Exhibit B-3 (2004)",
+      "giabs": 1.0,
+      "giabs_source": "US EPA RAGS Part E, Exhibit 4-1 (2004)",
+      "toxicity_note": "For soil dermal contact, RAGS Part E notes VOCs volatilize rapidly and default ABSd is not assigned."
+    }
+  },
+  "cadmium": {
+    "display_name": "Cadmium",
+    "aliases": [
+      "cd",
+      "cadmium (cd)"
+    ],
+    "chemical_class": "Heavy Metal",
+    "notes": "Water vs. dietary oral RfDs differ due to bioavailability; ATSDR provides chronic inhalation MRL.",
+    "media_guidelines": {
+      "water": {
+        "value": 0.003,
+        "unit": "mg/L",
+        "source": "WHO Drinking-water Quality Guideline (2022; US EPA MCL = 0.005 mg/L)",
+        "organization": "WHO",
+        "source_document": "WHO Guidelines for Drinking-water Quality (4th ed.)",
+        "publication_year": "2022"
+      },
+      "soil": {
+        "value": 7.1,
+        "unit": "mg/kg",
+        "source": "US EPA Regional Screening Level (non-cancer residential soil, 2024)",
+        "organization": "US EPA",
+        "source_document": "Regional Screening Levels (RSLs) Generic Tables",
+        "publication_year": "2024"
+      },
+      "food": {
+        "value": 0.1,
+        "unit": "mg/kg",
+        "source": "Codex Alimentarius CXS 193-1995 (illustrative cereal/vegetable range)",
+        "organization": "FAO/WHO Codex",
+        "source_document": "General Standard for Contaminants and Toxins in Food and Feed (CXS 193-1995)",
+        "publication_year": "2019"
+      },
+      "air": {
+        "value": 5e-06,
+        "unit": "mg/m³",
+        "source": "WHO Air Quality Guidelines for Europe (5 ng/m³, 2000)",
+        "organization": "WHO",
+        "source_document": "Air Quality Guidelines for Europe (2nd ed.)",
+        "publication_year": "2000"
+      }
+    },
+    "toxicity": {
+      "oral_rfd": {
+        "value": 0.0005,
+        "unit": "mg/kg-day",
+        "source": "US EPA IRIS Oral RfD — Water (1989)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Cadmium (CASRN 7440-43-9)",
+        "publication_year": "1989",
+        "target_endpoint": "Renal (significant proteinuria)"
+      },
+      "oral_rfd_food": {
+        "value": 0.001,
+        "unit": "mg/kg-day",
+        "source": "US EPA IRIS Oral RfD — Food (1989)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Cadmium (CASRN 7440-43-9)",
+        "publication_year": "1989",
+        "target_endpoint": "Renal (significant proteinuria)"
+      },
+      "inhalation_rfc": {
+        "value": 1e-05,
+        "unit": "mg/m³",
+        "source": "ATSDR Chronic Inhalation MRL (0.01 µg/m³, 2012)",
+        "organization": "ATSDR",
+        "source_document": "Toxicological Profile for Cadmium",
+        "publication_year": "2012",
+        "target_endpoint": "Renal / Respiratory"
+      },
+      "oral_csf": null,
+      "inhalation_iur": {
+        "value": 0.0018,
+        "unit": "(µg/m³)^-1",
+        "source": "US EPA IRIS Inhalation Unit Risk (1.8E-3, 1987)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Cadmium",
+        "publication_year": "1987",
+        "target_endpoint": "Respiratory tract cancer"
+      },
+      "dermal_abs_soil": 0.001,
+      "dermal_abs_source": "US EPA RAGS Part E, Exhibit 3-4 (2004)",
+      "dermal_kp_water_cm_hr": 0.001,
+      "dermal_kp_source": "US EPA RAGS Part E, Exhibit B-4 (2004)",
+      "giabs": 0.05,
+      "giabs_source": "US EPA RAGS Part E, Exhibit 4-1 (water GIABS = 0.05, 2004)",
+      "toxicity_note": "Oral RfD differentiates water (0.0005) and food (0.001 mg/kg-day)."
+    }
+  },
+  "chromium (vi)": {
+    "display_name": "Chromium (VI)",
+    "aliases": [
+      "cr(vi)",
+      "hexavalent chromium",
+      "chromium 6",
+      "chromium"
+    ],
+    "chemical_class": "Heavy Metal",
+    "notes": "Hexavalent chromium toxicity benchmarks (US EPA IRIS).",
+    "media_guidelines": {
+      "water": {
+        "value": 0.05,
+        "unit": "mg/L",
+        "source": "WHO Provisional Drinking-water Guideline (total chromium, 2022)",
+        "organization": "WHO",
+        "source_document": "WHO Guidelines for Drinking-water Quality (4th ed.)",
+        "publication_year": "2022"
+      },
+      "soil": {
+        "value": 0.3,
+        "unit": "mg/kg",
+        "source": "US EPA Regional Screening Level (residential soil, Cr(VI), 2024)",
+        "organization": "US EPA",
+        "source_document": "Regional Screening Levels (RSLs) Generic Tables",
+        "publication_year": "2024"
+      },
+      "air": {
+        "value": 0.0001,
+        "unit": "mg/m³",
+        "source": "US EPA IRIS Inhalation RfC (Cr(VI) particulates, 1998)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Chromium (VI) (CASRN 18540-29-9)",
+        "publication_year": "1998"
+      }
+    },
+    "toxicity": {
+      "oral_rfd": {
+        "value": 0.003,
+        "unit": "mg/kg-day",
+        "source": "US EPA IRIS Oral RfD (1998)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Chromium (VI)",
+        "publication_year": "1998",
+        "target_endpoint": "No adverse effect observed in chronic rat study (systemic)"
+      },
+      "inhalation_rfc": {
+        "value": 0.0001,
+        "unit": "mg/m³",
+        "source": "US EPA IRIS Inhalation RfC (particulates, 1998)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Chromium (VI)",
+        "publication_year": "1998",
+        "target_endpoint": "Respiratory (nasal septum atrophy / lactate dehydrogenase)"
+      },
+      "oral_csf": null,
+      "inhalation_iur": {
+        "value": 0.012,
+        "unit": "(µg/m³)^-1",
+        "source": "US EPA IRIS Inhalation Unit Risk (1.2E-2, 1998)",
+        "organization": "US EPA",
+        "source_document": "IRIS Chemical Assessment Summary: Chromium (VI)",
+        "publication_year": "1998",
+        "target_endpoint": "Lung cancer"
+      },
+      "dermal_abs_soil": null,
+      "dermal_kp_water_cm_hr": 0.002,
+      "dermal_kp_source": "US EPA RAGS Part E, Exhibit B-4 (2004)",
+      "giabs": 0.025,
+      "giabs_source": "US EPA RAGS Part E, Exhibit 4-1 (2004)",
+      "toxicity_note": "Valence-specific analysis is essential (Cr(III) vs Cr(VI))."
+    }
+  }
+}
